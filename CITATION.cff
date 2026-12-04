@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Metadata-Bound AES-GCM with Ed25519 Signatures for Detecting Tampering, File Swapping and Nonce Reuse in Cloud Storage"
+authors:
+  - family-names: Palhade
+    given-names: Anuja
+    orcid: "https://orcid.org/0009-0000-7779-9947"
+    affiliation: "MIT Art, Design and Technology University, Pune; Vikrant University, Gwalior"
+  - family-names: Vikhar
+    given-names: Pradnya
+    affiliation: "Vikrant University, Gwalior"
+version: 1.0.0
+date-released: 2026-12-04
+license: MIT
+repository-code: "https://github.com/anujapalhade/metadata-bound-aes-eddsa"
+keywords: [cloud security, AES-GCM, Ed25519, data integrity, nonce reuse]
