@@ -1,9 +1,13 @@
 # Metadata-Bound AES-GCM with Ed25519 (MB-AES-EdDSA)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24819325.svg)](https://doi.org/10.5281/zenodo.24819325)
+
 Code and data for the paper:
 
 > A. Palhade and P. Vikhar, "Metadata-Bound AES-GCM with Ed25519 Signatures for Detecting
 > Tampering, File Swapping and Nonce Reuse in Cloud Storage" (conference paper, 2026).
+>
+> Code archive: https://doi.org/10.5281/zenodo.24819325
 
 MB-AES-EdDSA is a small client-side model for tamper-evident cloud storage. Each file version
 is encrypted with AES-256-GCM under its own key, the file name, version and owner are passed to
@@ -55,9 +59,8 @@ Intel Xeon VM with 2 vCPUs and 7.8 GB RAM, Linux 6.18.
 
 ## Authors
 
-Anuja Palhade (Anuja Chincholkar), MIT Art, Design and Technology University, Pune, and
-Vikrant University, Gwalior — palhadeanuja@gmail.com
-Pradnya Vikhar, Vikrant University, Gwalior
+Anuja Palhade, Department of Computer Science and Engineering, Vikrant University, Gwalior — palhadeanuja@gmail.com
+Pradnya Vikhar, Department of Computer Science and Engineering, Vikrant University, Gwalior
 
 ## License
 
