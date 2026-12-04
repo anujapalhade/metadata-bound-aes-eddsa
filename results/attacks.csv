@@ -1,0 +1,10 @@
+model,A1 Ciphertext tampering,A2 File swapping,A3 Metadata tampering,A4 Key substitution and forgery,A5 Nonce reuse,A6 Rollback to older version,Normal reads wrongly rejected
+B1 AES-GCM,1000,0,0,0,0,0,0
+B2 AES-GCM+Ed25519 (ciphertext),1000,0,0,0,0,0,0
+P MB-AES-EdDSA,1000,1000,1000,1000,1000,0,0
+P-SIG (no signed manifest),1000,1000,1000,0,1000,0,0
+P-AAD (no metadata AAD),1000,1000,1000,1000,1000,0,0
+P-KEY (one long-term key),1000,1000,1000,1000,1000,0,0
+P-REG (no nonce registry),1000,1000,1000,1000,1000,0,0
+P-PIN (key from cloud directory),1000,1000,1000,0,1000,0,0
+P-KEY-REG (both nonce defences removed),1000,1000,1000,1000,0,0,0

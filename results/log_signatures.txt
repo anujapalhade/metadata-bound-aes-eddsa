@@ -1,0 +1,4 @@
+{'scheme': 'Ed25519', 'sign_median_us': 27.574, 'sign_p95_us': 46.81340000000001, 'verify_median_us': 87.5485, 'verify_p95_us': 135.87405, 'signature_bytes': 64, 'public_key_bytes': 32, 'deterministic': True}
+{'scheme': 'ECDSA P-256', 'sign_median_us': 21.134, 'sign_p95_us': 28.43275, 'verify_median_us': 67.653, 'verify_p95_us': 85.2996, 'signature_bytes': 70, 'public_key_bytes': 33, 'deterministic': False}
+{'scheme': 'RSA-2048-PSS', 'sign_median_us': 259.1755, 'sign_p95_us': 283.4895, 'verify_median_us': 28.646, 'verify_p95_us': 35.752750000000006, 'signature_bytes': 256, 'public_key_bytes': 294, 'deterministic': False}
+manifest bytes: 415

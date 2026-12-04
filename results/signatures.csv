@@ -1,0 +1,4 @@
+scheme,sign_median_us,sign_p95_us,verify_median_us,verify_p95_us,signature_bytes,public_key_bytes,deterministic
+Ed25519,27.574,46.81340000000001,87.5485,135.87405,64,32,True
+ECDSA P-256,21.134,28.43275,67.653,85.2996,70,33,False
+RSA-2048-PSS,259.1755,283.4895,28.646,35.752750000000006,256,294,False

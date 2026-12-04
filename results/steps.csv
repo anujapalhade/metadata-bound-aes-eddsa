@@ -1,0 +1,11 @@
+size,step,median_ms
+1 MB,Encrypt (AES-GCM),0.106289
+1 MB,Hash (SHA-256),1.154027
+1 MB,Wrap / unwrap key,0.018407
+1 MB,Sign / verify manifest,0.130635
+1 MB,Decrypt (AES-GCM),0.099972
+100 MB,Encrypt (AES-GCM),53.720139
+100 MB,Hash (SHA-256),144.833441
+100 MB,Wrap / unwrap key,0.119618
+100 MB,Sign / verify manifest,0.165697
+100 MB,Decrypt (AES-GCM),53.92666

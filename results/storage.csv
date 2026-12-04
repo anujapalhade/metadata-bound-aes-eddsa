@@ -1,0 +1,4 @@
+model,ciphertext_overhead,metadata_bytes,signature_bytes,total_added_bytes
+B1 AES-GCM,16,77,0,93
+B2 AES-GCM+Ed25519 (ciphertext),16,77,64,157
+P MB-AES-EdDSA,16,331,64,411
